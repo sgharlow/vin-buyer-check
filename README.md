@@ -1,3 +1,5 @@
+> 📦 **Archived** — VIN decode vs. seller-claims checker (NHTSA vPIC), built for a Devpost Tiny Tools test submission, Jul 2026 (test entry; not judged). Not maintained. Code and history remain browsable.
+
 # VIN Buyer Check
 
 VIN Buyer Check is a hackathon-sized Next.js app for private used-car buyers. It decodes a VIN with the official NHTSA vPIC API, compares the decoded vehicle identity against seller claims, and presents buyer next steps.
